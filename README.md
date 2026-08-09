@@ -28,11 +28,13 @@ Designing a modular decision intelligence platform that harvests, synchronizes, 
 
 Current research focus: protected draw-oriented decision intelligence as a case study in evidence harvesting, slice-based comparison, explainable diagnostics, and post-event learning. The public work shows the architecture and engineering discipline while keeping proprietary methodology private.
 
+Recent engine work has focused on stricter validation before evaluation: separating fixture harvesting from scoring, rejecting incomplete evidence, enforcing individual confidence thresholds rather than average-only scoring, and keeping real-world source checks offline before any decision logic runs.
+
 ## Public Boundary
 
 My public repositories are intentionally portfolio-safe. They demonstrate architecture, data modeling, normalization, configurable evaluation, explainable diagnostics, tests, CI, and documentation using synthetic examples and generic rules.
 
-Private datasets, provider-specific workflows, operational automation, proprietary thresholds, scoring combinations, and deeper research methodology remain outside the public codebase.
+Private datasets, provider-specific workflows, operational automation, proprietary thresholds, scoring combinations, confidence formulas, and deeper research methodology remain outside the public codebase.
 
 ## Featured Project
 
@@ -45,6 +47,8 @@ The project demonstrates:
 - multi-source data ingestion
 - incremental synchronization patterns
 - multi-source data fusion
+- harvest-before-evaluation workflow design
+- strict evidence validation boundaries
 - dataset normalization and entity resolution
 - configurable evaluation rules
 - explainable evaluation pipelines
@@ -55,7 +59,7 @@ The project demonstrates:
 
 Repository: https://github.com/damiosy-ux/decision-intelligence-platform
 
-Current public build as of 2026-07-29: Python reference implementation, synthetic examples, configurable rules, tests, CI, architecture notes, roadmap, progress snapshots, profile claim map, protected research-positioning notes, and public-scope safeguards.
+Current public build as of 2026-08-09: Python reference implementation, synthetic examples, configurable rules, tests, CI, architecture notes, roadmap, progress snapshots, profile claim map, protected research-positioning notes, and public-scope safeguards.
 
 ## Technical Interests
 
@@ -66,6 +70,8 @@ Current public build as of 2026-07-29: Python reference implementation, syntheti
 - State management
 - Entity resolution
 - Data normalization
+- Evidence validation
+- Offline evaluation workflows
 - Pattern recognition
 - Explainable analytics
 - Evidence fusion
