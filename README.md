@@ -28,7 +28,7 @@ Designing a modular decision intelligence platform that harvests, synchronizes, 
 
 Current research focus: protected draw-oriented decision intelligence as a case study in evidence harvesting, slice-based comparison, explainable diagnostics, and post-event learning. The public work shows the architecture and engineering discipline while keeping proprietary methodology private.
 
-Recent engine work has focused on stricter validation before evaluation: separating harvesting from scoring, rejecting incomplete evidence, exposing passed and failed rule groups, and distinguishing eligibility scores from statistically calibrated confidence. Real-world source checks remain offline until evidence is complete.
+Recent engine work has focused on stricter validation before evaluation: separating harvesting from scoring, rejecting incomplete evidence and malformed configuration, rejecting ambiguous ties, exposing passed and failed rule groups, and distinguishing eligibility scores from statistically calibrated confidence. Real-world source checks remain offline until evidence is complete.
 
 ## Public Boundary
 
@@ -59,7 +59,7 @@ The project demonstrates:
 
 Repository: https://github.com/damiosy-ux/decision-intelligence-platform
 
-Current public build as of 2026-08-14: Python reference implementation, synthetic examples, configurable rules, passed/failed diagnostics, fail-closed validation, tests, CI, architecture notes, roadmap, progress snapshots, profile claim map, and public-scope safeguards.
+Current public build as of 2026-08-24: Python reference implementation, synthetic examples, validated external rules, deterministic tie rejection, passed/failed diagnostics, fail-closed evidence handling, tests, CI, architecture notes, roadmap, progress snapshots, profile claim map, and public-scope safeguards.
 
 ## Technical Interests
 
