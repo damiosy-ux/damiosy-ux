@@ -1,4 +1,4 @@
-# Hi, I'm Damiosy
+# Decision Intelligence Systems
 
 I design and build decision intelligence systems that transform fragmented, multi-source datasets into structured, explainable, and continuously improving analytical workflows.
 
@@ -26,9 +26,9 @@ My long-term focus is Incremental Intelligence: engineering systems that continu
 
 Designing a modular decision intelligence platform that harvests, synchronizes, and fuses heterogeneous datasets into a unified knowledge base for explainable pattern recognition, evidence-based evaluation, and continuous learning.
 
-Current research focus: protected draw-oriented decision intelligence as a case study in evidence harvesting, slice-based comparison, explainable diagnostics, and post-event learning. The public work shows the architecture and engineering discipline while keeping proprietary methodology private.
+Current research focuses on protected, domain-specific decision workflows as case studies in evidence harvesting, slice-based comparison, explainable diagnostics, and post-event learning. Public work demonstrates the architecture and engineering discipline while keeping proprietary methodology private.
 
-Recent engine work has focused on stricter validation before evaluation: separating harvesting from scoring, rejecting incomplete evidence and malformed configuration, rejecting ambiguous ties, exposing passed and failed rule groups, and distinguishing eligibility scores from statistically calibrated confidence. Real-world source checks remain offline until evidence is complete.
+Recent engine work has focused on stricter validation before evaluation: separating harvesting from scoring, rejecting incomplete evidence and malformed configuration, rejecting ambiguous ties, exposing passed and failed rule groups, and distinguishing rule eligibility from statistically calibrated confidence. Production integrations and real-world evaluation remain private.
 
 ## Public Boundary
 
@@ -59,7 +59,7 @@ The project demonstrates:
 
 Repository: https://github.com/damiosy-ux/decision-intelligence-platform
 
-Current public build as of 2026-08-24: Python reference implementation, synthetic examples, validated external rules, deterministic tie rejection, passed/failed diagnostics, fail-closed evidence handling, tests, CI, architecture notes, roadmap, progress snapshots, profile claim map, and public-scope safeguards.
+Current public build as of 2026-08-31: Python reference implementation, synthetic examples, validated external rules, deterministic tie rejection, passed/failed diagnostics, fail-closed evidence handling, evidence-strength labels, tests, CI, architecture notes, roadmap, progress snapshots, profile claim map, and public-scope safeguards.
 
 ## Technical Interests
 
