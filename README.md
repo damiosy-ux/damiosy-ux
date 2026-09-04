@@ -4,7 +4,7 @@ I design and build decision intelligence systems that transform fragmented, mult
 
 My work focuses on data ingestion, incremental synchronization, provider alignment, evidence fusion, pattern recognition, and feedback-driven learning. Rather than relying on isolated data sources, I build data pipelines that normalize, reconcile, and fuse heterogeneous datasets into a unified knowledge base for transparent, auditable, and explainable decision support.
 
-Although football analytics serves as the current research domain, the underlying architecture is domain-agnostic. The platform is built around reusable engineering principles including data quality validation, entity resolution, incremental synchronization, evidence fusion, explainable evaluation, and continuous learning from verified outcomes.
+The underlying architecture is domain-agnostic and built around reusable engineering principles including data quality validation, entity resolution, incremental synchronization, evidence fusion, explainable evaluation, and continuous learning from verified outcomes.
 
 My long-term focus is Incremental Intelligence: engineering systems that continuously synchronize heterogeneous data sources, reconcile evidence, and evolve their knowledge through verified outcomes rather than periodic full rebuilds.
 
@@ -59,7 +59,7 @@ The project demonstrates:
 
 Repository: https://github.com/damiosy-ux/decision-intelligence-platform
 
-Current public build as of 2026-08-31: Python reference implementation, synthetic examples, validated external rules, deterministic tie rejection, passed/failed diagnostics, fail-closed evidence handling, evidence-strength labels, tests, CI, architecture notes, roadmap, progress snapshots, profile claim map, and public-scope safeguards.
+Current public build as of 2026-09-04: Python reference implementation, synthetic examples, validated external rules, deterministic tie rejection, passed/failed diagnostics, fail-closed evidence handling, evidence-strength labels, tests, CI, architecture notes, roadmap, progress snapshots, profile claim map, and public-scope safeguards. Percentage confidence remains excluded unless supported by documented calibration.
 
 ## Technical Interests
 
