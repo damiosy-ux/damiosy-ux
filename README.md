@@ -30,7 +30,7 @@ Current research focuses on protected, domain-specific decision workflows as cas
 
 Recent engine work has focused on stricter validation before evaluation: separating harvesting from scoring, rejecting incomplete evidence and malformed configuration, rejecting ambiguous ties, exposing passed and failed rule groups, and distinguishing rule eligibility from statistically calibrated confidence. Production integrations and real-world evaluation remain private.
 
-The latest research cycle adds schema-coverage auditing and context-preserving evidence slices. This makes missing metric families, mismatched sample windows, and unsupported comparisons explicit before any evaluation is allowed to run. Public documentation describes the validation architecture only; source mappings, matching tolerances, scoring interactions, and outcome research remain private.
+The latest research cycle adds tested schema-coverage auditing and context-preserving evidence slices. The public reference now rejects missing offensive or defensive evidence dimensions and mismatched contexts or sample windows before evaluation. Source mappings, matching tolerances, scoring interactions, and outcome research remain private.
 
 ## Public Boundary
 
@@ -63,7 +63,7 @@ The project demonstrates:
 
 Repository: https://github.com/damiosy-ux/decision-intelligence-platform
 
-Current public build as of 2026-10-01: Python reference implementation, synthetic examples, validated external rules, deterministic tie rejection, passed/failed diagnostics, fail-closed evidence handling, evidence-strength labels, schema-coverage documentation, context-preserving evidence design, tests, CI, architecture notes, roadmap, progress snapshots, profile claim map, and public-scope safeguards. Percentage confidence remains excluded unless supported by documented calibration.
+Current public build as of 2026-10-25: Python reference implementation, synthetic examples, validated external rules, deterministic tie rejection, passed/failed diagnostics, fail-closed evidence handling, evidence-strength labels, schema-coverage auditing, tested context and sample-window comparability, tests, CI, architecture notes, roadmap, progress snapshots, profile claim map, and public-scope safeguards. Percentage confidence remains excluded unless supported by documented calibration.
 
 ## Technical Interests
 
