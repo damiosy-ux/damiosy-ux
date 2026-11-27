@@ -32,6 +32,8 @@ Recent engine work has focused on stricter validation before evaluation: separat
 
 The latest research cycle adds tested schema-coverage auditing and context-preserving evidence slices. The public reference now rejects missing offensive or defensive evidence dimensions and mismatched contexts or sample windows before evaluation. Source mappings, matching tolerances, scoring interactions, and outcome research remain private.
 
+Research progress as of 2026-11-27 includes chronological evidence checks, separate analysis of overlapping contexts, auditable review of contradictory signals, and identity matching experiments with explicit approval boundaries. Engineering work also includes streaming evidence fusion to limit memory use while preserving record content and merge behavior, alongside storage recovery and integrity checks. These implementations and their detailed calculations are preserved privately; experimental findings remain subject to validation.
+
 ## Public Boundary
 
 My public repositories are intentionally portfolio-safe. They demonstrate architecture, data modeling, normalization, configurable evaluation, explainable diagnostics, tests, CI, and documentation using synthetic examples and generic rules.
@@ -63,7 +65,7 @@ The project demonstrates:
 
 Repository: https://github.com/damiosy-ux/decision-intelligence-platform
 
-Current public build as of 2026-10-25: Python reference implementation, synthetic examples, validated external rules, deterministic tie rejection, passed/failed diagnostics, fail-closed evidence handling, evidence-strength labels, schema-coverage auditing, tested context and sample-window comparability, tests, CI, architecture notes, roadmap, progress snapshots, profile claim map, and public-scope safeguards. Percentage confidence remains excluded unless supported by documented calibration.
+Current public reference: Python implementation, synthetic examples, validated external rules, deterministic tie rejection, passed/failed diagnostics, fail-closed evidence handling, evidence-strength labels, schema-coverage auditing, tested context and sample-window comparability, tests, CI, architecture notes, roadmap, progress snapshots, profile claim map, and public-scope safeguards. The November progress note distinguishes the public reference from private engineering and research. Percentage confidence requires documented calibration.
 
 ## Technical Interests
 
