@@ -34,6 +34,8 @@ The latest research cycle adds tested schema-coverage auditing and context-prese
 
 Research progress as of 2026-11-27 includes chronological evidence checks, separate analysis of overlapping contexts, auditable review of contradictory signals, and identity matching experiments with explicit approval boundaries. Engineering work also includes streaming evidence fusion to limit memory use while preserving record content and merge behavior, alongside storage recovery and integrity checks. These implementations and their detailed calculations are preserved privately; experimental findings remain subject to validation.
 
+December progress: I extended the private engine to reconstruct what was knowable at a given cutoff, compare the same evidence across distinct contexts, and reconcile pre-event assessments with verified outcomes. The research keeps conflicting and missing evidence visible and records when a conclusion depends on the order of source records. The public reference continues to demonstrate the underlying validation and explainability patterns with synthetic examples.
+
 ## Public Boundary
 
 My public repositories are intentionally portfolio-safe. They demonstrate architecture, data modeling, normalization, configurable evaluation, explainable diagnostics, tests, CI, and documentation using synthetic examples and generic rules.
